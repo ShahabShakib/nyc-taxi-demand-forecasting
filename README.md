@@ -79,7 +79,7 @@ python -m pip install -r requirements.txt
 
 ### 3. Run the notebook
 
-Open `ShahabShakib_Milestone3.ipynb` in Visual Studio Code with the Jupyter extension installed.
+Open ipynb file in Visual Studio Code with the Jupyter extension installed.
 
 Select the Python environment containing the required packages and run all cells sequentially.
 
